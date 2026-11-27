@@ -26,9 +26,6 @@
 ## 📊 GitHub Stats
 
 
-
-
-
 ---
 <p align="center">
 ⭐ If you like my projects, give them a star!
