@@ -1,5 +1,5 @@
 <p align="center">
-<img src=".github/assets/zechuan_lintai.png" width="700">
+<img src="./zechuan_lintai.png" width="700">
 </p>
 
 <div align="center">
